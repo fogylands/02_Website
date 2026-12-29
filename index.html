@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="index.css">
+    <title>My First Page</title>
+  </head>
+  <body>
+    <h1>Die rechte Sonne in der Schweiz.</h1>
+    <a>Sonne</a>
+    <p>This is a paragraph.</p>
+    <a href="team.html">Team</a>
+
+    <div class="profile-filter">
+        <label for="profile-filter">Filtern nach Profil:</label>
+        <select id="profile-filter">
+            <option value="">Alle Profile</option>
+        </select>
+        <label for="tag-filter">Filtern nach Tag:</label>
+        <select id="tag-filter"></select>
+        <label><input id="sun-filter" type="checkbox"> Nur mit Sonnen-Emoji 🌞 (Bild, Beschreibung oder Kommentar)</label>
+        <button id="save-tags" type="button" hidden>tags.js speichern</button>
+    </div>
+
+    <div id="archive" class="gallery"></div>
+    <datalist id="tag-suggestions"></datalist>
+    <script src="sonne-images.js"></script>
+    <script src="tags.js"></script>
+    <script src="comments.js"></script>
+    <script src="descriptions.js"></script>
+    <script>
+        const archive = document.getElementById("archive");
+        const profileFilter = document.getElementById("profile-filter");
+        const getTimestamp = (path) => path.match(/(\d{4}-\d{2}-\d{2})_(\d{2}-\d{2}-\d{2})_UTC/);
+        const getProfile = (path) => path.split("/").slice(-2, -1)[0];
+
+        const sortedImages = window.archiveImages
+            .sort((a, b) => {
+                const timestampA = getTimestamp(a);
+                const timestampB = getTimestamp(b);
+                const timeA = `${timestampA[1]} ${timestampA[2]}`;
+                const timeB = `${timestampB[1]} ${timestampB[2]}`;
+                return timeA.localeCompare(timeB) || a.localeCompare(b);
+            });
+
+        [...new Set(sortedImages.map(getProfile))]
+            .sort((a, b) => a.localeCompare(b))
+            .forEach((profile) => {
+                const option = document.createElement("option");
+                option.value = profile;
+                option.textContent = profile;
+                profileFilter.appendChild(option);
+            });
+
+        // Tags: stored in tags.js. Open index.html?edit to change them.
+        const tagFilter = document.getElementById("tag-filter");
+        const tagSuggestions = document.getElementById("tag-suggestions");
+        const saveTags = document.getElementById("save-tags");
+        const editMode = new URLSearchParams(location.search).has("edit");
+        const draftKey = "symbolism-tags-draft";
+        const parseTags = (text) => [...new Set(text.split(",").map((tag) => tag.trim()).filter(Boolean))];
+        const serializeTags = (tags) => JSON.stringify(Object.fromEntries(Object.entries(tags).sort(([a], [b]) => a.localeCompare(b))), null, 4);
+        let tagsByPath = { ...window.archiveTags };
+
+        if (editMode) {
+            // Unsaved changes stay in this browser until tags.js contains them.
+            const draft = localStorage.getItem(draftKey);
+            if (draft === serializeTags(tagsByPath)) {
+                localStorage.removeItem(draftKey);
+            } else if (draft) {
+                tagsByPath = JSON.parse(draft);
+            }
+            saveTags.hidden = false;
+        }
+
+        const updateTagOptions = () => {
+            const selectedTag = tagFilter.value;
+            const tags = [...new Set(Object.values(tagsByPath).flat())].sort((a, b) => a.localeCompare(b));
+            tagFilter.replaceChildren(new Option("Alle Tags", ""), ...tags.map((tag) => new Option(tag, tag)));
+            tagFilter.value = tags.includes(selectedTag) ? selectedTag : "";
+            tagSuggestions.replaceChildren(...tags.map((tag) => new Option(tag, tag)));
+        };
+
+        const createTagInput = (path) => {
+            const input = document.createElement("input");
+            input.className = "tag-input";
+            input.placeholder = "Tags, mit Komma getrennt";
+            input.setAttribute("aria-label", "Tags");
+            input.setAttribute("list", "tag-suggestions");
+            input.value = (tagsByPath[path] || []).join(", ");
+            input.addEventListener("change", () => {
+                const tags = parseTags(input.value);
+                if (tags.length) {
+                    tagsByPath[path] = tags;
+                } else {
+                    delete tagsByPath[path];
+                }
+                input.value = tags.join(", ");
+                localStorage.setItem(draftKey, serializeTags(tagsByPath));
+                updateTagOptions();
+            });
+            return input;
+        };
+
+        const createTagList = (path) => {
+            const list = document.createElement("div");
+            list.className = "tags";
+            (tagsByPath[path] || []).forEach((tag) => {
+                const button = document.createElement("button");
+                button.type = "button";
+                button.textContent = tag;
+                button.addEventListener("click", () => {
+                    tagFilter.value = tag;
+                    renderArchive();
+                });
+                list.appendChild(button);
+            });
+            return list;
+        };
+
+        saveTags.addEventListener("click", () => {
+            const link = document.createElement("a");
+            const file = new Blob([`window.archiveTags = ${serializeTags(tagsByPath)};\n`], { type: "text/javascript" });
+            link.href = URL.createObjectURL(file);
+            link.download = "tags.js";
+            link.click();
+            setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+        });
+
+        // Descriptions: built by update-descriptions.py. Long ones are shortened until clicked.
+        const getDescription = (path) => {
+            const [, date, time] = getTimestamp(path);
+            return window.archiveDescriptions[`${date}_${time}`] || "";
+        };
+
+        const createDescription = (path) => {
+            const text = getDescription(path);
+            if (!text) return "";
+            const details = document.createElement("details");
+            const summary = document.createElement("summary");
+            const description = document.createElement("span");
+            details.className = "description";
+            details.open = sunFilter.checked && sunEmoji.test(text);
+            description.textContent = text;
+            summary.appendChild(description);
+            details.appendChild(summary);
+            return details;
+        };
+
+        // Comments: built by update-comments.py, stored by publish time of the post.
+        const sunFilter = document.getElementById("sun-filter");
+        const sunEmoji = /[☀🌞🌅🌄🌇🌤⛅🌥🌦🔆🔅]/u;
+        const getComments = (path) => {
+            const [, date, time] = getTimestamp(path);
+            const comments = window.archiveComments[`${date}_${time}`] || [];
+            return sunFilter.checked ? comments.filter((comment) => sunEmoji.test(comment.text)) : comments;
+        };
+
+        // A sun emoji inside the image or video itself is marked with the tag "Emoji".
+        const hasSunEmoji = (path) =>
+            (tagsByPath[path] || []).includes("Emoji") ||
+            sunEmoji.test(getDescription(path)) ||
+            getComments(path).length > 0;
+
+        const createComments = (path) => {
+            const comments = getComments(path);
+            if (!comments.length) return "";
+            const details = document.createElement("details");
+            const summary = document.createElement("summary");
+            const list = document.createElement("ul");
+            details.className = "comments";
+            details.open = sunFilter.checked;
+            summary.textContent = comments.length === 1 ? "1 Kommentar" : `${comments.length} Kommentare`;
+            comments.forEach((comment) => {
+                const item = document.createElement("li");
+                const info = document.createElement("small");
+                const text = document.createElement("div");
+                info.textContent = [comment.account, comment.date, comment.likes ? `${comment.likes} Likes` : ""].filter(Boolean).join(" — ");
+                text.textContent = comment.text;
+                item.append(info, text);
+                list.appendChild(item);
+            });
+            details.append(summary, list);
+            return details;
+        };
+
+        // Videos play muted while they are on screen and pause when scrolled away,
+        // so the browser does not load all videos at once.
+        const videoObserver = new IntersectionObserver((entries) => {
+            entries.forEach(({ target, isIntersecting }) => {
+                if (isIntersecting) {
+                    target.play().catch(() => {});
+                } else {
+                    target.pause();
+                }
+            });
+        }, { rootMargin: "200px" });
+
+        const renderArchive = () => {
+            const selectedProfile = profileFilter.value;
+            const selectedTag = tagFilter.value;
+            videoObserver.disconnect();
+            archive.replaceChildren();
+
+            sortedImages.forEach((path) => {
+                if (selectedProfile && getProfile(path) !== selectedProfile) {
+                    return;
+                }
+                if (selectedTag && !(tagsByPath[path] || []).includes(selectedTag)) {
+                    return;
+                }
+                if (sunFilter.checked && !hasSunEmoji(path)) {
+                    return;
+                }
+                const [, date, time] = getTimestamp(path);
+                const account = getProfile(path);
+                const figure = document.createElement("figure");
+                const videoPath = window.archiveVideoMap[path];
+                const isVideo = Boolean(videoPath);
+                const media = document.createElement(isVideo ? "video" : "img");
+                const caption = document.createElement("figcaption");
+
+                if (isVideo) {
+                    media.src = videoPath;
+                    if (path !== videoPath) media.poster = path;
+                    media.preload = "none";
+                    media.muted = true;
+                    media.loop = true;
+                    media.playsInline = true;
+                    videoObserver.observe(media);
+                    media.setAttribute("aria-label", `${account}, uploaded ${date} ${time.replace(/-/g, ":")} UTC`);
+                    media.textContent = "Your browser does not support embedded videos.";
+                } else {
+                    media.src = path;
+                    media.alt = `${account}, uploaded ${date} ${time.replace(/-/g, ":")} UTC`;
+                    media.loading = "lazy";
+                }
+                caption.textContent = `${account} — ${date} ${time.replace(/-/g, ":")} UTC`;
+                figure.append(media, caption, createDescription(path), editMode ? createTagInput(path) : createTagList(path), createComments(path));
+                archive.appendChild(figure);
+            });
+        };
+
+        // team.html links here with ?profile=<account> to show one profile.
+        const requestedProfile = new URLSearchParams(location.search).get("profile");
+        if ([...profileFilter.options].some((option) => option.value === requestedProfile)) {
+            profileFilter.value = requestedProfile;
+        }
+        profileFilter.addEventListener("change", renderArchive);
+        tagFilter.addEventListener("change", renderArchive);
+        sunFilter.addEventListener("change", renderArchive);
+        updateTagOptions();
+        renderArchive();
+    </script>
+  </body>
+</html>

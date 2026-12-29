@@ -1,0 +1,105 @@
+img {
+    height: auto;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 0;
+    align-items: start;
+}
+
+.profile-filter {
+    margin: 1rem 0;
+}
+
+.profile-filter select {
+    margin-left: 0.5rem;
+}
+
+figure {
+    margin: 0;
+    min-width: 0;
+}
+
+/* All images and videos get the same format and are cropped to fill it.
+   Change the ratio here, e.g. 1 / 1 (square) or 9 / 16 (Reels). */
+.gallery img,
+.gallery video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    background-color: black;
+}
+
+figcaption {
+    overflow-wrap: anywhere;
+    font-size: 0.75rem;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    margin-top: 0.25rem;
+}
+
+.tags button {
+    font-size: 0.75rem;
+}
+
+.tag-input {
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 0.25rem;
+}
+
+.comments {
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+}
+
+.comments summary {
+    cursor: pointer;
+}
+
+.comments ul {
+    list-style: none;
+    margin: 0.25rem 0 0;
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 0;
+}
+
+.comments li {
+    margin-bottom: 0.5rem;
+    overflow-wrap: anywhere;
+}
+
+.description {
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+}
+
+.description summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+.description summary::-webkit-details-marker {
+    display: none;
+}
+
+.description span {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    white-space: pre-line;
+}
+
+.description[open] span {
+    display: block;
+}

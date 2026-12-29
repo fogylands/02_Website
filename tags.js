@@ -1,0 +1,529 @@
+window.archiveTags = {
+    "library/media/Sonne/colin.schaffner_jt/2026-07-06_13-48-38_UTC.mp4": [
+        "Merch"
+    ],
+    "library/media/Sonne/colin.schaffner_jt/2026-11-25_17-19-03_UTC.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/corchia.manuel/2026-07-29_09-59-01_UTC.jpg": [
+        "Radkreuz"
+    ],
+    "library/media/Sonne/corchia.manuel/2026-07-29_14-07-14_UTC.jpg": [
+        "Radkreuz",
+        "Bauernsonne",
+        "Emoji"
+    ],
+    "library/media/Sonne/corchia.manuel/2026-08-01_17-22-45_UTC.jpg": [
+        "Bauernsonne",
+        "Radkreuz"
+    ],
+    "library/media/Sonne/corchia.manuel/2026-08-22_16-15-20_UTC_5.jpg": [
+        "Licht",
+        "Foto"
+    ],
+    "library/media/Sonne/corchia.manuel/2026-08-27_16-55-55_UTC.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/corchia.manuel/2026-09-17_19-07-53_UTC.jpg": [
+        "Emoji",
+        "Strahlen",
+        "Berge"
+    ],
+    "library/media/Sonne/corchia.manuel/2026-09-22_16-40-00_UTC.jpg": [
+        "Julfest",
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/corchia.manuel/2026-10-16_15-25-28_UTC.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/corchia.manuel/2026-10-18_14-55-48_UTC.jpg": [
+        "Emoji",
+        "Radkreuz"
+    ],
+    "library/media/Sonne/corchia.manuel/2026-11-03_17-07-18_UTC.jpg": [
+        "Radkreuz",
+        "Strahlen",
+        "Berge"
+    ],
+    "library/media/Sonne/corchia.manuel/2026-11-25_17-19-03_UTC.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/corchia.manuel/2026-12-02_22-25-32_UTC_5.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-08-31_16-32-57_UTC_1.jpg": [
+        "Licht",
+        "Foto"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-08-31_16-32-57_UTC_12.jpg": [
+        "Licht",
+        "Foto"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-08-31_16-32-57_UTC_4.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-09-28_16-19-09_UTC.jpg": [
+        "Licht",
+        "Foto",
+        "Merch"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-09-30_16-00-45_UTC_12.jpg": [
+        "Licht",
+        "Foto"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-09-30_16-00-45_UTC_13.jpg": [
+        "Licht",
+        "Foto"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-09-30_16-00-45_UTC_3.jpg": [
+        "Licht"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-09-30_16-00-45_UTC_4.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-10-05_16-15-46_UTC.jpg": [
+        "Emoji",
+        "Merch",
+        "Berge",
+        "Licht"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-10-12_16-42-18_UTC.jpg": [
+        "Emoji"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-10-16_15-25-28_UTC.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-10-18_15-19-11_UTC.jpg": [
+        "Emoji",
+        "Berge",
+        "Merch"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-10-19_16-02-24_UTC.jpg": [
+        "Berge",
+        "Bauernsonne",
+        "Emoji",
+        "Licht"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-10-25_16-37-11_UTC.jpg": [
+        "Berge",
+        "Emoji",
+        "Foto"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-11-01_17-37-55_UTC.jpg": [
+        "Berge",
+        "Emoji",
+        "Foto"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-11-03_16-07-53_UTC.jpg": [
+        "Bauernsonne",
+        "Merch",
+        "Berge"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-11-10_16-31-16_UTC.jpg": [
+        "Emoji",
+        "Berge"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-11-11_16-33-20_UTC.jpg": [
+        "Bauernsonne",
+        "Merch",
+        "Berge"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-11-17_16-33-33_UTC_4.jpg": [
+        "Berge",
+        "Emoji"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-11-25_16-26-13_UTC.jpg": [
+        "Emoji",
+        "Berge"
+    ],
+    "library/media/Sonne/helvetii_felices/2026-11-26_16-27-14_UTC.jpg": [
+        "Bauernsonne",
+        "Merch",
+        "Berge"
+    ],
+    "library/media/Sonne/marlon_basel/2026-07-15_11-41-20_UTC_1.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/marlon_basel/2026-07-15_11-41-20_UTC_2.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/marlon_basel/2026-07-16_08-56-43_UTC.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/marlon_basel/2026-11-25_16-17-39_UTC.mp4": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-02-22_18-21-26_UTC.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-03-19_17-25-37_UTC.jpg": [
+        "Foto",
+        "Licht"
+    ],
+    "library/media/Sonne/onzeunion/2026-04-03_13-50-55_UTC_5.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-04-05_14-39-26_UTC_1.jpg": [
+        "Energie"
+    ],
+    "library/media/Sonne/onzeunion/2026-04-10_17-33-10_UTC_7.jpg": [
+        "Foto",
+        "Licht"
+    ],
+    "library/media/Sonne/onzeunion/2026-04-13_17-01-18_UTC.jpg": [
+        "Licht"
+    ],
+    "library/media/Sonne/onzeunion/2026-04-14_09-17-09_UTC.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-04-20_13-09-44_UTC_5.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-04-23_17-46-22_UTC_1.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-04-23_17-46-22_UTC_4.jpg": [
+        "Energie"
+    ],
+    "library/media/Sonne/onzeunion/2026-04-23_17-46-22_UTC_5.jpg": [
+        "Licht"
+    ],
+    "library/media/Sonne/onzeunion/2026-04-25_09-26-48_UTC_4.jpg": [
+        "Licht"
+    ],
+    "library/media/Sonne/onzeunion/2026-04-26_12-19-43_UTC.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-04-30_09-34-57_UTC.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-05-03_15-05-00_UTC.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-05-10_15-41-09_UTC.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-05-18_11-58-42_UTC_1.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-05-18_11-58-42_UTC_2.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-05-28_13-51-53_UTC_1.jpg": [
+        "Energie"
+    ],
+    "library/media/Sonne/onzeunion/2026-05-28_13-51-53_UTC_3.jpg": [
+        "Energie"
+    ],
+    "library/media/Sonne/onzeunion/2026-05-28_13-51-53_UTC_8.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-05-31_15-00-18_UTC.jpg": [
+        "Bauernsonne",
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-03_12-44-16_UTC_5.jpg": [
+        "Bauernsonne",
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-11_14-15-58_UTC_1.jpg": [
+        "Energie"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-12_17-13-18_UTC_5.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-15_16-40-23_UTC_2.jpg": [
+        "Licht"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-20_19-23-15_UTC_6.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-24_07-41-51_UTC_3.jpg": [
+        "Energie"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-24_07-41-51_UTC_9.jpg": [
+        "Energie"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-25_09-28-05_UTC.jpg": [
+        "Bauernsonne",
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-27_10-03-28_UTC_6.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-27_18-08-45_UTC.jpg": [
+        "Merch",
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-28_15-00-35_UTC.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-29_18-04-34_UTC_2.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-06-29_18-04-34_UTC_3.jpg": [
+        "Licht"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-02_12-14-14_UTC_2.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-02_12-14-14_UTC_4.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-10_11-59-59_UTC_1.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-10_11-59-59_UTC_5.jpg": [
+        "Foto"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-10_11-59-59_UTC_9.jpg": [
+        "Licht",
+        "Foto"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-15_15-40-42_UTC_2.jpg": [
+        "Energie"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-17_16-59-40_UTC_2.jpg": [
+        "Licht",
+        "Foto"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-20_14-42-48_UTC_1.jpg": [
+        "Licht"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-20_14-42-48_UTC_10.jpg": [
+        "Julfest"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-20_14-42-48_UTC_11.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-22_14-23-05_UTC_1.jpg": [
+        "Foto"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-22_14-23-05_UTC_3.jpg": [
+        "Foto"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-24_13-59-37_UTC_3.jpg": [
+        "Foto"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-28_18-06-46_UTC.jpg": [
+        "Bauernsonne",
+        "Merch",
+        "Rohmilch"
+    ],
+    "library/media/Sonne/onzeunion/2026-07-30_13-22-27_UTC_3.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-03_09-31-40_UTC_4.jpg": [
+        "Merch",
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-05_18-57-04_UTC.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-06_17-07-06_UTC_1.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-06_17-07-06_UTC_9.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-10_09-19-22_UTC_2.jpg": [
+        "Energie"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-13_16-26-30_UTC_6.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-20_11-28-20_UTC.jpg": [
+        "Merch",
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-21_09-45-58_UTC_1.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-21_09-45-58_UTC_6.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-29_17-00-58_UTC_1.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-29_17-00-58_UTC_2.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-29_17-00-58_UTC_3.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-29_17-00-58_UTC_5.jpg": [
+        "Merch",
+        "Emoji"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-30_18-11-09_UTC_2.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-08-30_18-11-09_UTC_3.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-09-01_18-55-10_UTC_1.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-09-01_18-55-10_UTC_2.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-09-07_10-45-36_UTC_4.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-09-08_18-30-40_UTC_1.jpg": [
+        "Merch",
+        "Emoji",
+        "Foto"
+    ],
+    "library/media/Sonne/onzeunion/2026-09-13_16-21-24_UTC.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-09-14_09-38-26_UTC_1.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-09-14_09-38-26_UTC_6.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-09-21_13-48-15_UTC.jpg": [
+        "Merch",
+        "Rohmilch",
+        "Emoji"
+    ],
+    "library/media/Sonne/onzeunion/2026-09-23_15-35-16_UTC_8.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-09-26_15-03-58_UTC_profile_pic.jpg": [
+        "Licht",
+        "Foto"
+    ],
+    "library/media/Sonne/onzeunion/2026-09-29_09-34-36_UTC.jpg": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/onzeunion/2026-10-02_09-32-19_UTC_2.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-10-03_08-52-59_UTC.jpg": [
+        "Merch",
+        "Energie",
+        "Bauernsonne",
+        "Licht",
+        "Foto"
+    ],
+    "library/media/Sonne/onzeunion/2026-10-03_13-43-55_UTC.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-10-04_14-30-04_UTC_1.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-10-04_14-30-04_UTC_3.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-10-09_14-21-22_UTC.jpg": [
+        "Energie"
+    ],
+    "library/media/Sonne/onzeunion/2026-10-30_17-19-01_UTC.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-11-01_16-05-26_UTC_5.jpg": [
+        "Merch",
+        "Licht"
+    ],
+    "library/media/Sonne/onzeunion/2026-11-01_16-05-26_UTC_6.jpg": [
+        "Merch",
+        "Licht",
+        "Foto"
+    ],
+    "library/media/Sonne/onzeunion/2026-11-02_13-15-42_UTC.jpg": [
+        "Licht",
+        "Foto",
+        "Bauernsonne",
+        "Berge"
+    ],
+    "library/media/Sonne/onzeunion/2026-11-10_15-43-39_UTC_1.jpg": [
+        "Foto",
+        "Licht"
+    ],
+    "library/media/Sonne/onzeunion/2026-11-16_09-20-37_UTC_14.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-11-18_10-13-32_UTC.jpg": [
+        "Licht",
+        "Foto",
+        "Berge"
+    ],
+    "library/media/Sonne/onzeunion/2026-11-29_11-51-01_UTC_5.jpg": [
+        "Foto",
+        "Licht"
+    ],
+    "library/media/Sonne/onzeunion/2026-11-30_13-08-46_UTC_6.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/onzeunion/2026-12-04_10-16-31_UTC_9.jpg": [
+        "Merch"
+    ],
+    "library/media/Sonne/rechte_optik/2026-07-26_13-31-37_UTC.jpg": [
+        "Emoji"
+    ],
+    "library/media/Sonne/rechte_optik/2026-07-27_11-31-46_UTC.jpg": [
+        "Radkreuz"
+    ],
+    "library/media/Sonne/rechte_optik/2026-07-29_14-07-14_UTC.jpg": [
+        "Radkreuz",
+        "Bauernsonne",
+        "Emoji"
+    ],
+    "library/media/Sonne/rechte_optik/2026-08-12_08-56-11_UTC.mp4": [
+        "Remigration",
+        "Radkreuz"
+    ],
+    "library/media/Sonne/rechte_optik/2026-10-18_14-55-48_UTC.jpg": [
+        "Emoji",
+        "Radkreuz"
+    ],
+    "library/media/Sonne/selina_sunnetanz/2025-06-26_10-21-44_UTC.mp4": [
+        "Radkreuz",
+        "Julfest"
+    ],
+    "library/media/Sonne/selina_sunnetanz/2026-06-24_10-17-46_UTC_1.jpg": [
+        "Julfest",
+        "Radkreuz"
+    ],
+    "library/media/Sonne/selina_sunnetanz/2026-06-24_10-17-46_UTC_2.jpg": [
+        "Julfest",
+        "Radkreuz"
+    ],
+    "library/media/Sonne/selina_sunnetanz/2026-06-24_10-17-46_UTC_3.jpg": [
+        "Julfest"
+    ],
+    "library/media/Sonne/selina_sunnetanz/2026-06-24_10-17-46_UTC_4.jpg": [
+        "Julfest"
+    ],
+    "library/media/Sonne/selina_sunnetanz/2026-06-26_11-11-20_UTC.mp4": [
+        "Bauernsonne",
+        "Radkreuz"
+    ],
+    "library/media/Sonne/selina_sunnetanz/2026-07-20_16-06-10_UTC.mp4": [
+        "Energie"
+    ],
+    "library/media/Sonne/selina_sunnetanz/2026-08-01_08-16-11_UTC_2.mp4": [
+        "Emoji"
+    ],
+    "library/media/Sonne/selina_sunnetanz/2026-11-14_10-02-27_UTC_1.jpg": [
+        "Emoji"
+    ],
+    "library/media/Sonne/selina_sunnetanz/2026-11-14_10-02-27_UTC_5.mp4": [
+        "Foto"
+    ],
+    "library/media/Sonne/tobias_lingg.jt/2026-10-16_15-25-28_UTC.mp4": [
+        "Bauernsonne"
+    ],
+    "library/media/Sonne/tobias_lingg.jt/2026-11-11_15-09-57_UTC_3.jpg": [
+        "Emoji"
+    ],
+    "library/media/Sonne/tobias_lingg.jt/2026-11-11_15-09-57_UTC_4.jpg": [
+        "Emoji"
+    ],
+    "library/media/Sonne/tobias_lingg.jt/2026-11-25_17-19-03_UTC.jpg": [
+        "Bauernsonne"
+    ]
+};
